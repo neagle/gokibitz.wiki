@@ -1,3 +1,7 @@
+These are the things I'm thinking about right now. I'm making them public so that if you have any thoughts or feedback, you can let me know. Users are already having a big impact on GoKibitz's development through their feature requests, and I'm immensely grateful for the good ideas they've contributed.
+
+None of the things listed here are promises, obviously, and this roadmap is liable to change at any time.
+
 ## Near Future
 
 ### Sequences
