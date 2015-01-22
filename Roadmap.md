@@ -45,3 +45,7 @@ But doing this has proven far more challenging than I expected. If anyone can he
 ## More Distant Future
 
 Right now I'm just worrying about the near future.
+
+## Feedback
+
+Have any thoughts on these things, or ideas that aren't listed here? Let me know! [Email me](mailto:admin@gokibitz.com) or [hit me up on Twitter](https://twitter.com/gokibitz).
