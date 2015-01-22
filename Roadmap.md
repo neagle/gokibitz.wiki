@@ -1,5 +1,3 @@
-# Roadmap
-
 ## Near Future
 
 ### Sequences
